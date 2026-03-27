@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { ArrowDown, FolderOpen, Mail } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
-const titles = ['AI/ML Student', 'Data Scientist', 'Deep Learning Enthusiast', 'Problem Solver'];
+const titles = ['AI/ML Student', 'Full stack developer', 'Deep Learning Enthusiast', 'Problem Solver'];
 
 export default function HeroSection() {
   const [titleIndex, setTitleIndex] = useState(0);
